@@ -1,0 +1,37 @@
+{
+    "name": "reflys/api-php",
+    "description": "Official PHP client for the Reflys API v1 (contacts, conversations, WhatsApp messages, campaigns, automations, webhooks).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "reflys",
+        "whatsapp",
+        "api",
+        "sdk",
+        "webhooks"
+    ],
+    "homepage": "https://developers.reflys.com",
+    "authors": [
+        {
+            "name": "Reflys",
+            "homepage": "https://developers.reflys.com"
+        }
+    ],
+    "support": {
+        "docs": "https://developers.reflys.com/sdks/"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Reflys\\Api\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "minimum-stability": "stable"
+}
